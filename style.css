@@ -1,0 +1,80 @@
+*{
+    margin: 2px;; 
+    padding: 10; 
+    box-sizing: border-box;}
+body{
+font-family: Arial, Helvetica, sans-serif; background-color: white;
+color: #333; line-height: 1.6;
+}
+
+
+header {
+background-color: white; color:
+grey;
+padding: 20px 10px; position: fixed;
+width: 100%;
+box-shadow: Opx 2px 10px [rgba(0, 0,0,0.2) ;}
+.logo{
+
+
+float: left; 
+font-size:24px;
+font-weight: bold; padding-left: 30px;}
+
+nav{
+    float: right;
+}
+nav a{
+    color: black;
+    text-decoration: none;
+    margin-left: 15px;
+}
+nav a:hover{
+    color:blue;
+}
+section-title{
+    text-align: center;
+    padding: 50px 10px 10;
+    color: #333;
+
+}
+.column{
+    float: left;
+    width:31%;
+    margin: 1;
+    background: white;
+    border:1 px solid#dddd;
+}
+#about us{
+    background-color: #ffff;
+    padding: 60px 0;
+    clear: both;
+}
+.side-img{
+    float: left;
+    width: 45%;
+}
+.side-img img{
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 5px 5px 15px #ccc;
+}
+.side-text{
+    float:right;
+    width: 50%;
+    padding-top: 20px;
+}
+#contact{
+    background-color: aqua;
+    padding: 60px 0;
+    clear: both;
+}
+.footer{
+    height: 40px;
+     background-color: black;
+     color:white;
+     text-align: center;
+     clear: both;
+     padding: 20px;
+
+}
